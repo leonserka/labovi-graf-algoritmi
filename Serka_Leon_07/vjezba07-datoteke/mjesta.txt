@@ -1,0 +1,15 @@
+Bol Murvica 4
+Bol Nerezisca 9
+Bol Pucisca 11
+Murvica Nerezisca 7
+Murvica Selca 15
+Nerezisca Pucisca 8
+Nerezisca Supetar 10
+Nerezisca Milna 12
+Pucisca Selca 6
+Pucisca Supetar 12
+Supetar Milna 9
+Supetar Sutivan 5
+Milna Sutivan 8
+Selca Sumartin 5
+Pucisca Sumartin 14
